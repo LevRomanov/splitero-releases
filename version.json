@@ -1,6 +1,6 @@
 {
   "version": "0.6.0",
   "url": "https://github.com/LevRomanov/splitero-releases/releases/download/v0.6.0/Splitero.exe",
-  "sha256": "ЗАМЕНИ_ПОСЛЕ_СБОРКИ",
+  "sha256": "7BE4D644EFFBCA8E233086F913A690DE637F2E02D1DE490D2E368134D6C15838 *dist_release_0.6.0/Splitero.exe",
   "notes": "Ускорена карта и добавлено автообновление"
 }
